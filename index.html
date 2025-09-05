@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Match Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="level-1">
+  <header>
+    <h1>Memory Match Game</h1>
+    <div class="scoreboard">
+      <span>Level: 
+        <select id="level-select">
+          <option value="1">Level 1 (4x4)</option>
+          <option value="2">Level 2 (5x4)</option>
+          <option value="3" selected>Level 3 (5x5)</option>
+          <option value="4">Level 4 (6x6)</option>
+        </select>
+      </span>
+      <span>Moves: <span id="moves">0</span></span>
+      <span>Time: <span id="timer">0:00</span></span>
+      <button id="restart">Restart</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="game-board" id="game-board"></div>
+  </main>
+
+  <!-- Winner Popup -->
+  <div id="winner-popup" class="popup">
+    <div class="popup-content">
+      <h2>🎉 You are a Winner! 🎉</h2>
+      <p id="final-stats"></p>
+      <button id="play-again">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
